@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+	<title>Super Specialist Hospital</title>
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+	<header class="navbar">
+		<div class="container nav-inner">
+			<div class="brand">
+				<div class="brand-mark" aria-hidden="true">✚</div>
+				<div class="brand-text">
+					<strong>Generalcare</strong>
+					<span>Specialist Hospital</span>
+				</div>
+			</div>
+
+			<nav class="nav-links">
+				<a href="#">Home</a>
+				<a href="#">Service</a>
+				<a href="#">About Us</a>
+				<a href="#">Blog</a>
+				<a href="#">Contact Us</a>
+				<a class="btn btn-chip" href="#">Book Appointment</a>
+			</nav>
+		</div>
+	</header>
+
+	<section class="hero">
+		<div class="container hero-inner">
+			<div class="hero-copy">
+				<h1>Premium Treatments for a Healthy Lifestyle</h1>
+				<p>
+					Seamlessly advance scalable architectures with future‑ready growth strategies.
+					Implement low‑risk, high‑return process enhancements tailored for mission‑critical testing procedures.
+				</p>
+
+				<!-- <div class="cta-row">
+					<a href="#" class="btn btn-primary">View Our Hospital</a>
+					<div class="online-chip"><span class="dot"></span> 2500+ Doctors Online</div>
+				</div>
+
+				<div class="search-card">
+					<div class="search-icon">🔎</div>
+					<input type="text" placeholder="Search the Medical" aria-label="Search the Medical"/>
+					<button class="btn btn-dark">Search</button>
+				</div> -->
+			</div>
+
+			<div class="hero-visual">
+				<div class="blob"></div>
+				<img src="doctor.png" alt="Doctor" class="doctor-img">
+			</div>
+		</div>
+	</section>
+
+	<section class="stats">
+		<div class="container stat-grid">
+			<div class="stat">
+				<div class="stat-value">4500+</div>
+				<div class="stat-label">Happy Patients</div>
+			</div>
+			<div class="stat">
+				<div class="stat-value">200</div>
+				<div class="stat-label">Hospital Room</div>
+			</div>
+			<div class="stat">
+				<div class="stat-value">500+</div>
+				<div class="stat-label">Award Win</div>
+			</div>
+			<div class="stat">
+				<div class="stat-value">20+</div>
+				<div class="stat-label">Ambulance</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="finder">
+		<div class="container">
+			<div class="finder-bar">
+				<select>
+					<option selected>Select Department</option>
+					<option>Cardiology</option>
+					<option>Neurology</option>
+					<option>Orthopedics</option>
+					<option>Radiology</option>
+				</select>
+				<select>
+					<option selected>Select Doctor</option>
+					<option>Dr. Morgan</option>
+					<option>Dr. Lee</option>
+					<option>Dr. Patel</option>
+				</select>
+				<input type="date" />
+				<select>
+					<option selected>Select Location</option>
+					<option>Main Campus</option>
+					<option>City Clinic</option>
+				</select>
+				<button class="btn btn-dark">Search</button>
+			</div>
+		</div>
+	</section>
+
+	<section class="departments">
+		<div class="container">
+			<h2>Department Category</h2>
+			<p class="subtle">Browse by department for tailored services and expert solutions</p>
+			<div class="dept-grid">
+				<div class="dept"><span>🩺</span> General</div>
+				<div class="dept"><span>🫀</span> Cardiology</div>
+				<div class="dept"><span>🫁</span> Pulmonology</div>
+				<div class="dept"><span>🦷</span> Dental</div>
+				<div class="dept"><span>🧠</span> Neurology</div>
+				<div class="dept"><span>🦴</span> Orthopedics</div>
+			</div>
+		</div>
+	</section>
+
+	<script>
+		document.getElementById('y').textContent = new Date().getFullYear();
+	</script>
+</body>
+</html>
